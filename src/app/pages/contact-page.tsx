@@ -75,7 +75,7 @@ export function ContactPage() {
               </h3>
               <p className="text-white/70 text-sm"
                 style={{ fontFamily: 'var(--font-body)' }}>
-                contact@senegal-sport360.sn
+                mbodjicheikh98@gmail.com
               </p>
             </GlassCard>
 
@@ -97,7 +97,7 @@ export function ContactPage() {
               </h3>
               <p className="text-white/70 text-sm"
                 style={{ fontFamily: 'var(--font-body)' }}>
-                +221 33 123 45 67
+                +221 77 168 24 43
               </p>
             </GlassCard>
 
@@ -119,7 +119,7 @@ export function ContactPage() {
               </h3>
               <p className="text-white/70 text-sm"
                 style={{ fontFamily: 'var(--font-body)' }}>
-                Diamniadio, Dakar, Sénégal
+                Dakar, Sénégal
               </p>
             </GlassCard>
           </div>
